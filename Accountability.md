@@ -5,3 +5,5 @@ Roll the cloud is not only leading the way in the push for a more eco-friendly w
 * open source
 * open collaboration
 * openness
+
+This is the Roll the Cloud promise
