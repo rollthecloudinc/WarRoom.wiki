@@ -6,4 +6,6 @@ Produce eco friendly, green websites and apps.
 
 * Technical education
   * low income areas
+    * after work programs
+    * high schools
   * correctional facilities
