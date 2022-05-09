@@ -8,6 +8,8 @@ Tech:
   * Pre-rendering
   * Material Design
   * Redux (NgRx)
+  * Responsive programming
+  * REST
 * AWS
   * Open Search
     * search and observability
