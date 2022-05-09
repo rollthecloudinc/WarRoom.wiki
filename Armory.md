@@ -41,3 +41,12 @@ These are mostly alternative mvvm frameworks that are not presently being widely
 * vue
 * svelte
 * vanilla javascript app
+
+Considerations / Evaluation:
+
+* Microsoft Cloud
+* Google Cloud
+* Digital Ocean Cloud
+* Splunk Observability Cloud
+* Braintree
+* Stripe
