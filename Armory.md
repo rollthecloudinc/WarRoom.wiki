@@ -9,3 +9,5 @@ Tech:
 * AWS
   * Open Search
   * s3
+  * Cognito
+    * Federated Identities
