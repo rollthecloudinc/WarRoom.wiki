@@ -15,6 +15,11 @@ Tech:
     * static hosting
   * Cognito
     * Federated Identities
+  * Lambda
+    * golang
+    * nodejs
+    * python (future)
+  * Api Gateway
   * Athena (future)
   * SNS (future)
   * SQS (future)
