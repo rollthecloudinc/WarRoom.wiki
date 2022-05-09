@@ -6,6 +6,8 @@ Tech:
   * RxJS
   * Typescript
   * Pre-rendering
+  * Material Design
+  * Redux (NgRx)
 * AWS
   * Open Search
     * search and observability
