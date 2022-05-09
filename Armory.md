@@ -15,6 +15,10 @@ Tech:
     * static hosting
   * Cognito
     * Federated Identities
+  * Athena (future)
+  * SNS (future)
+  * SQS (future)
+  * Pinpoint (future)
 
 Honorable Mentions:
 
