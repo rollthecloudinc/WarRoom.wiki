@@ -3,6 +3,9 @@ This document is dedicated to outlining the tools and technologies being used to
 Tech:
 
 * Angular
+  * RxJS
+  * Typescript
+  * Pre-rendering
 * AWS
-* Open Search
-* s3
+  * Open Search
+  * s3
