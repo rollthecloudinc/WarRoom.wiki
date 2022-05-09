@@ -1,0 +1,1 @@
+Roll the cloud is not only leading the way in the push for a more eco-friendly web but also on a more open business model as well. Roll the Cloud will make expenses and purchases feely available for general public, stakeholders, donors, and contributors. Furthermore, all projects will remain in the public space. Issues will be public, roadmaps, and milestones.
