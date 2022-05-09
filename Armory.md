@@ -24,6 +24,9 @@ Tech:
   * SNS (future)
   * SQS (future)
   * Pinpoint (future)
+* Serverless Framework
+  * lambda
+  * Api Gateway
 
 Honorable Mentions:
 
