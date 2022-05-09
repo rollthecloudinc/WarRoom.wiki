@@ -1,6 +1,7 @@
-# Climate Change
+# Environment
 
-Produce eco friendly, green websites and apps.
+* eco friendly, green websites and apps.
+* support other eco-friendly tech initiatives
 
 # Social Welfare
 
