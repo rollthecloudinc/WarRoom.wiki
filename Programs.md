@@ -1,7 +1,7 @@
 # Environment
 
 * eco friendly, green websites and apps.
-* support other eco-friendly tech initiatives
+* support other eco-friendly tech initiatives aka GSF (green software foundation)
 
 # Social Welfare
 
