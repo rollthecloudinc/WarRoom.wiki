@@ -7,7 +7,6 @@ Tech:
   * Typescript
   * Pre-rendering
 * AWS
-  * Zero-Trust
   * Open Search
   * s3
   * Cognito
