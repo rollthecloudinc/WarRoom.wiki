@@ -15,3 +15,12 @@ Tech:
     * static hosting
   * Cognito
     * Federated Identities
+
+Honorable Mentions:
+
+These are mostly alternative mvvm frameworks that are not presently being widely used throughout the ecosystem. Although it is possible to use the flag ship platform druid as a shell to host micro-frontends built in the below technologies.
+
+* react
+* vue
+* svelte
+* vanilla javascript app
