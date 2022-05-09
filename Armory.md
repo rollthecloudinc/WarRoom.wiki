@@ -8,6 +8,10 @@ Tech:
   * Pre-rendering
 * AWS
   * Open Search
+    * search and observability
   * s3
+    * natural form storage
+    * media asset storage
+    * static hosting
   * Cognito
     * Federated Identities
