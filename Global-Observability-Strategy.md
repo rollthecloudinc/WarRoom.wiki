@@ -5,3 +5,9 @@ The lower cost slimmer solutions seems to be aws rum. My initial impression of a
 Cloudwatch rum has been implemented on rollthecloud.com. There are some caveats of this that need to be cited. The web client npm package doesn't support using a custom credentials provider since some dependency types part of the interface are private. Therefore, the normal means of using a cognito client provider can'r be used like in awos. Secondly rum doesn't seem compatible with the enhanced identity pool flow. However, the user pools that have been setup us this flow. Therefore, an independent dedicated flow with class flow was setup. I'm not sure whether turning on class flow for the normal identity pool would have negative consequences but choose to avoid dealing with that by simply using the automated identity pool option for the rum monitor. All and all though this looks pretty legit. Druid now has a module awrum that can be configured using an app initializer to wire up aws rum monitoring.
 
 The class flow uses cookies. Therefore, a cookie prompt is needed for users.
+
+RUM Pricing
+
+With CloudWatch RUM, **you incur charges for every RUM event** that CloudWatch RUM receives. Each data item collected using the RUM web client is considered a RUM event. Examples of RUM events include a page view, a JavaScript error, and an HTTP error. You have options for which types of events are collected by each app monitor. You can activate or deactivate options to collect performance telemetry events, JavaScript errors, HTTP errors, and X-Ray traces. For more information about choosing these options, see Step 2: Create an app monitor and Information collected by the CloudWatch RUM web client. For more information about pricing, see Amazon CloudWatch Pricing.
+
+The pricing might be a problem. Need to closely monitor. Also there are additional charges for x-ray, trace, and log storage in coud watch I believe. This could become expensive. **Monitor closely**.
