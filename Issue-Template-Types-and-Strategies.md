@@ -1,1 +1,1 @@
-This document will discuss processes that can be put into place to optimize development. The focus will be breaking down high level tasks into smaller, specific pieces that can easily be executed with lesser ambiguity.
+This document will discuss processes that can be put into place to optimize development. The focus will be breaking down high level tasks into smaller, specific pieces that can easily be executed with lesser ambiguity. This will be an experiement likely used to try out using contractors or freelancers.
