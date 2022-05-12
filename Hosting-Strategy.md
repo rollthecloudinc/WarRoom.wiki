@@ -1,0 +1,1 @@
+After trying out github hosting using pages I have come to the conclusion that using aws cloudfront is a better solution. One of the primary reasons for this is the flexibility of of using edge functions. Edge functions will be critical for automating rendering of dynamic pages.
