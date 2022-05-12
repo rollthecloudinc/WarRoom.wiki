@@ -1,0 +1,1 @@
+Should druid0 be used as the host for all production services domains like open search, s3, etc?
