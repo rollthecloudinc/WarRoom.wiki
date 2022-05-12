@@ -1,1 +1,1 @@
-Should druid0.com be used as the host for all production services domains like open search, s3, etc?
+Should druid0.com be used as the host for all production services domains like open search, s3, etc? We own it might as well put it to use, no. It looks a bit more legit to being actual domain names I think rather than default aws domains.
