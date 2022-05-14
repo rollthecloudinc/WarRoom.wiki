@@ -1,0 +1,1 @@
+When a panel page is saved it will be pre-rendered and automatically deployed to the target hosting origin like s3. This pipeline can also include some quality assurance tests like e2e using TestCafe or Playwright.
