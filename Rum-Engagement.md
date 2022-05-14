@@ -5,3 +5,5 @@ Some ideas here are:
 Measuring the effectiveness of posting links to content. For example, how effective is it posting a link to the rollthecloud mainsite. This might be measured by looking at the traffic that immediately follows.
 
 Trying to identify who is actually viewing and how long they are engaged. For example, does someone who visits the site read the whole page or drop off immediately only get part way though.
+
+Are views initiated through posted links and if so which ones.
