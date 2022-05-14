@@ -1,0 +1,1 @@
+https://www.501c3.org/pros-and-cons-of-using-form-1023-ez-for-starting-a-nonprofit/
