@@ -2,7 +2,7 @@
 * Crash down and destroy like a wave (rolling cloud)
 * Lift and shift lightweight architecture
 
-Restore the natural order of the world.
+Stop climate change in its tracks and restore our natural world
 
 https://impactful.ninja/best-charities-for-climate-change/
 
