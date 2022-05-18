@@ -10,4 +10,4 @@ Are views initiated through posted links and if so which ones.
 
 By looking at this info insights can be gleaned about the quality and effectiveness of the communication present. Whether it requires modification of doing the job intended keeping viewers engaged.
 
-Tracking follow though. For example, given a link to main site does it lead to exploring druid demos.
+Tracking follow though. For example, given a link to main site does it lead to exploring druid demos or calls to action like clicking links to github.
