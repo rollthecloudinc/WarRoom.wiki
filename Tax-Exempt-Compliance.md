@@ -1,0 +1,1 @@
+https://www.boardeffect.com/blog/how-to-check-your-501c3-status-dos-and-donts/
