@@ -1,0 +1,1 @@
+[website-energy-consumption](https://www.wholegraindigital.com/blog/website-energy-consumption/)
