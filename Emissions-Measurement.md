@@ -1,2 +1,6 @@
 * [website-energy-consumption](https://www.wholegraindigital.com/blog/website-energy-consumption/)
 * [calculations](https://sustainablewebdesign.org/calculating-digital-emissions/)
+
+https://www.wholegraindigital.com/blog/website-energy-efficiency/
+
+I think rollthecloud.com is partially skewed due to the known issue with pre-rendering. The same issue being presented as flicking with the metrics for first contentful paint and layout shift. This is an issue being addressed in newer versions of Angular.
