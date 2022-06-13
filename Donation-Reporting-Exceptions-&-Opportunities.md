@@ -6,8 +6,8 @@ Can facilities include digital facilities such as; SaaS to build web sites?
 
 Free of discounted parking.
 
-Can parking include parking a donors website.
+Can parking include parking a donors website?
 
 Discounts on purchases from giftshop.
 
-Can giftshop include marketplace of gifts as in private extensions.
+Can giftshop include marketplace of gifts as in private extensions?
