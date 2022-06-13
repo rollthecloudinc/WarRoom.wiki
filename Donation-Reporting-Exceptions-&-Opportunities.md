@@ -3,3 +3,7 @@
 Free or discounted admissions to organization **facilities** or events.
 
 Can facilities include digital facilities such as; SaaS to build web sites?
+
+Free of discounted parking.
+
+Can parking include parking a donors website.
