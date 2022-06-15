@@ -34,4 +34,5 @@ Annual/monthly membership.
 * Commerce
   * Purchase of goods, services
 * Leads
+* Personalization (classifieds-ui)
 
