@@ -12,7 +12,7 @@ Druid core will ALWAYS remain open source and free to the public.
 
 The Net0Web will be montly/annual subscription model where proceeds are divided between profit, climate donations, mainteniance cost.
 
-## Extensions
+## Spellbook
 
 Extensions will either be one time fees or subscription based monthly/annual.
 
