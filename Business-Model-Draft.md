@@ -14,5 +14,9 @@ Extensions will either be one time fees or subscription based monthly/annual.
 
 ## Classifieds UI
 
+Each ad will cost a fixed amount.
+
 ## Zingurus
+
+Annual/monthly membership.
 
