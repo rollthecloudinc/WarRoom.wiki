@@ -33,6 +33,6 @@ Annual/monthly membership.
 * Customers
 * Commerce
   * Purchase of goods, services
-* Leads
+* Leads (classifieds-ui)
 * Personalization (classifieds-ui)
 
