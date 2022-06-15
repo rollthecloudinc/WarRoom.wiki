@@ -32,5 +32,5 @@ Annual/monthly membership.
 * Media Streaming?
 * Customers
 * Commerce
-  * Online payment processing
+  * Purchase of goods, services
 
