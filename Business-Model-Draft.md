@@ -33,4 +33,5 @@ Annual/monthly membership.
 * Customers
 * Commerce
   * Purchase of goods, services
+* Leads
 
