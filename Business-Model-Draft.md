@@ -28,4 +28,6 @@ Annual/monthly membership.
 * Reports
 * Advertising
 * Media Streaming?
+* Customers
+* Commerce
 
