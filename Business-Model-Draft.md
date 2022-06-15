@@ -1,5 +1,7 @@
 Ongoing theme will part of proceeds will always be put back into a diverse portfolio of sustainability efforts, nonprofits. Users might also be able to configure this through surveys.
 
+Estimate the value of services. Compare other cloud vendors pricing. Adjust for donations.
+
 ## Druid Core
 
 Druid core will ALWAYS remain open source and free to the public.
