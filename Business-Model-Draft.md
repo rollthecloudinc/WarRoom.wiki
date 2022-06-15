@@ -22,3 +22,10 @@ Each ad will cost a fixed amount.
 
 Annual/monthly membership.
 
+## Adds
+
+* Analytics
+* Reports
+* Advertising
+* Media Streaming?
+
