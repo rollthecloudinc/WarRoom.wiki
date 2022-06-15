@@ -2,6 +2,8 @@ Ongoing theme will part of proceeds will always be put back into a diverse portf
 
 Estimate the value of services. Compare other cloud vendors pricing. Adjust for donations.
 
+I think a large portion of the portfolio should be vested in giving back to corps with a central focus of offsets.
+
 ## Druid Core
 
 Druid core will ALWAYS remain open source and free to the public.
