@@ -1,1 +1,14 @@
 Framework, content, ideas for compelling donation story to be used on sites like gofundme.
+
+
+## Introduction
+
+Introduce yourself and what you're raising funds for
+
+## Motivation
+
+Describe why it's important to you
+
+## Value
+
+Explain how the funds will be used
