@@ -1,0 +1,1 @@
+Framework, content, ideas for compelling donation story to be used on sites like gofundme.
