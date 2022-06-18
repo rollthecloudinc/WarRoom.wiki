@@ -9,6 +9,8 @@ Introduce yourself and what you're raising funds for
 
 Describe why it's important to you
 
+* Web accounts for X of carbon
+
 ## Value
 
 Explain how the funds will be used
