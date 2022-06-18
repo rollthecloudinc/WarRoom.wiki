@@ -14,3 +14,5 @@ Describe why it's important to you
 ## Value
 
 Explain how the funds will be used
+
+* Open source sustainable content distribution platform
