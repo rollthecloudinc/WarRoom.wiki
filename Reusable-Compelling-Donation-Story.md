@@ -9,6 +9,8 @@ Introduce yourself and what you're raising funds for
 
 Describe why it's important to you
 
+Fostering better understanding of digital footprint through reducing system boundaries.
+
 * Web accounts for X of carbon
 
 ## Value
