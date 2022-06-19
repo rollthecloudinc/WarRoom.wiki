@@ -6,7 +6,8 @@ The major obstacle of accurately measuring carbon footprints is complexity. The 
 
 With that mind ROLL THE CLOUD INC. seeks to take a slightly different approach to a more traditional carbon accounting mechanism to understand environment impact. We work on the opposite end of the climate change shifting focus from educating, revealing enterprises carbon emissions to going head first into battle building software from start that is environment friendly. We advocate building brand new state of the art solutions that from their very inception have the best for the climate in mind. 
 
-Destructive force for good driven by decarbonization of the web through innovation and obsolescence of harmful legacy technology.
+Destructive force for good driven by decarbonization of the web.
+Debunk, obsolesce and innovate sustainable web solutions.
 
 
 ## Introduction
