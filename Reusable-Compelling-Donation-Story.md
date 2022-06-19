@@ -10,6 +10,8 @@ To that end ROLL THE CLOUD INC. is focused on significantly reducing web emissio
 
 At ROLL THE CLOUD INC. we have began from the beginning. Carefully researching, discovering, learning about ways the web can be made more sustainable reducing carbon emissions. Taking what has been learned and building the first ever modern framework for creating sustainable web experiences true to their word and global prosperity through real life climate action. Our goal is to bring this innovation to the masses in the form of not only a framework but an interactive website that enables anyone to build the web back better on sustainable web sites.
 
+We are seeking donations too fast track the sustainable web and are gracious in all participation provided.
+
 
 ## Introduction
 
