@@ -1,6 +1,9 @@
 Framework, content, ideas for compelling donation story to be used on sites like gofundme.
 
 
+The major obstacle of accurately measuring carbon footprints is complexity. The accuracy of carbon accounting decreases as the system boundaries of an organization expands. However, true accurate reporting of carbon emissions requires nearly everything from hardware to employee work habits be analyzed.
+
+
 ## Introduction
 
 Introduce yourself and what you're raising funds for
