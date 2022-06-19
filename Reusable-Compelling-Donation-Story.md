@@ -16,3 +16,7 @@ Describe why it's important to you
 Explain how the funds will be used
 
 * Open source sustainable content distribution platform
+
+# Resources
+
+* https://wellthatsinteresting.tech/exploring-digital-carbon-footprints/
