@@ -2,6 +2,8 @@ Framework, content, ideas for compelling donation story to be used on sites like
 
 # The Accounting Problem
 
+Climate change is the crisis of the modern world we live. We are beginning to not only understand but physically experience the impact of the harm our human evolution has had on the environment. Without drastic globally coordinated change the climate will continue to dissolve at rapid pace.
+
 The major obstacle of accurately measuring carbon footprints is complexity. The accuracy of carbon accounting decreases as the system boundaries of an organization expands. However, true accurate reporting of carbon emissions requires nearly everything from hardware to employee work habits be analyzed. This is a monumental task full of uncertainty and dynamic in nature always moving. One could go as far to say that no organization will ever have a true accurate account of its carbon emissions and impact of the environment. However, this doesn't mean we shouldn't at least try to do our best. 
 
 With that inmind ROLL THE CLOUD INC. seeks to take a slightly different approach to a more traditional carbon accounting mechanism to understand environment impact. We work on the opposite end of climate change shifting focus from educating, revealing enterprises carbon emissions to going head first into battle building software from start that is environment friendly. We advocate building brand new state of the art solutions that from their very inception have the best for the climate in mind. We are critical of all claims that legacy technology can be made truly environment friendly favoring the destructive rebirth of innovative sustainable centric solutions instead.
