@@ -11,13 +11,20 @@ ClassifiedsDev is intended to function as a single user pool for all internal an
 
 * dev: https://vertigo.druidcloud.dev
 * prod: https://vertigo.druidcloud.io
+* repo: https://github.com/rollthecloudinc/verti-go
 
 Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serverless api that contains all the functions to run druids and automate creation. Also provides powerful datastore integrated github as a modern, green database replacement. Vertigo is hosted on aws using lambdas and api gateway.
+
+
 
 ## Druid Demo
 
 * dev: https://demo.druidcloud.dev
 * prod: https://demo.druidcloud.io
+* repo: https://github.com/rollthecloudinc/ipe
+* build repo: https://github.com/rollthecloudinc/ipe-build
+* dev objects repo: https://github.com/rollthecloudinc/ipe-objects
+* prod objects repo: https://github.com/rollthecloudinc/ipe-objects-prod
 
 Online demonstration of druid editor and end to end testing target.
 
@@ -25,6 +32,10 @@ Online demonstration of druid editor and end to end testing target.
 
 * dev: https://spearhead.druidcloud.dev
 * prod: https://spearhead.druidcloud.io
+* repo: https://github.com/rollthecloudinc/spearhead
+* build repo: https://github.com/rollthecloudinc/speahead-build
+* dev objects repo: https://github.com/rollthecloudinc/spearhead-objects
+* prod objects repo: https://github.com/rollthecloudinc/spearhead-objects-prod
 
 Online demonstration of spearhead. This should match up with demo in most cases.
 
@@ -32,5 +43,9 @@ Online demonstration of spearhead. This should match up with demo in most cases.
 
 * dev: https://dev.rollthecloud.com
 * prod: https://rollthecloud.com
+* repo: https://github.com/rollthecloudinc/rtc
+* build repo: https://github.com/rollthecloudinc/rtc-build
+* dev objects repo: https://github.com/rollthecloudinc/rtc-objects
+* prod objects repo: https://github.com/rollthecloudinc/rtc-objects-prod
 
 The nonprofit main site.
