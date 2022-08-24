@@ -20,3 +20,10 @@ Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serv
 * prod: https://demo.druidcloud.io
 
 Online demonstration of druid editor and end to end testing target.
+
+## Spearhead Demo
+
+* dev: https://spearhead.druidcloud.dev
+* prod: https://spearhead.druidcloud.io
+
+Online demonstration of spearhead. This should match up with demo in most cases.
