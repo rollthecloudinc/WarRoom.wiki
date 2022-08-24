@@ -6,3 +6,10 @@
 The single sign on web experience is managed by AWS Cognito.
 
 ClassifiedsDev is intended to function as a single user pool for all internal and external registrations related to the web products.
+
+## Vertigo
+
+* dev: https://vertigo.druidcloud.dev
+* prod: https://vertigo/druidcloud.io
+
+Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serverless api that contains all the functions to run druids and automate creation. Also provides powerful datastore integrated github as a modern, green database replacement.
