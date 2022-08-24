@@ -1,4 +1,4 @@
-## Single Sign On
+## Authentication
 
 * dev: https://sso.druidcloud.dev
 * prod: https://sso.druidcloud.io
