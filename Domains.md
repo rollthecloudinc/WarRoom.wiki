@@ -13,3 +13,10 @@ ClassifiedsDev is intended to function as a single user pool for all internal an
 * prod: https://vertigo/druidcloud.io
 
 Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serverless api that contains all the functions to run druids and automate creation. Also provides powerful datastore integrated github as a modern, green database replacement. Vertigo is hosted on aws using lambdas and api gateway.
+
+## Druid Demo
+
+* dev: https://demo.druidcloud.dev
+* prod: https://demo.druidcloud.io
+
+Online demonstration of druid editor and end to end testing target.
