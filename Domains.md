@@ -21,6 +21,10 @@ Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serv
 * prod: https://vertigo.druidcloud.app
 * dev install: https://github.com/apps/rtc-vertigo-dev
 * prod install: https://github.com/apps/rtc-vertigo
+* repo: https://github.com/rollthecloudinc/vertigoapp
+* build repo: https://github.com/rollthecloudinc/vertigoapp-build
+* dev objects repo: https://github.com/rollthecloudinc/vertigoapp-objects
+* prod objects repo: https://github.com/rollthecloudinc/vertigoapp-objects-prod
 
 Low carbon data storage for JSON, documents, and media files.
 
