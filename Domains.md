@@ -17,6 +17,11 @@ Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serv
 
 ## Vertigo App
 
+* dev: https://vertigoapp.druidcloud.dev
+* prod: https://vertigo.druidcloud.app
+* dev install: https://github.com/apps/rtc-vertigo-dev
+* prod install: https://github.com/apps/rtc-vertigo
+
 ## Search
 
 * dev: https://search.druidcloud.dev
