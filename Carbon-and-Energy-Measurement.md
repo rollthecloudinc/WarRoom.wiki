@@ -15,6 +15,6 @@ At the most general level api gateway is conduit to measure carbon based on giga
 
 * USE1-DataTransfer-Out-Bytes
 
-The bytes transferred out can be converted to gigabytes than multiplied by known conversion scales for energy and carbon.
+The bytes transferred out can be converted to gigabytes than multiplied by known conversion scales for energy and carbon. The turth probably lies somewhere between the conservative and unconservative conversion factors.
 
 * https://ismaelvelasco.dev/emissions-in-1gb
