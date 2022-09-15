@@ -34,7 +34,7 @@ The other important metric would probably be the duration and memory usage of a 
 * C3DataTransfer-In-Bytes
 * C3DataTransfer-Out-Bytes
 
-* The amount of data transferred into Amazon Lambda from Amazon EC2 within the same AWS Region
+C3 = The amount of data transferred into Amazon Lambda from Amazon EC2 within the same AWS Region
 
 I think this is what c3 means from I was able to inturpret from the s3 billing and usage description.
 
