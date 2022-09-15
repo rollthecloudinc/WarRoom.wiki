@@ -22,3 +22,7 @@ The bytes transferred out can be converted to gigabytes than multiplied by known
 We can also use the size of the incoming http request for the same purpose.
 
 * USE1-ApiGatewayHttpSize
+
+Average amount of carbon per request/call can be calculated by dividing by the number of requests/calls per day/hour/month/year etc.
+
+* USE1-ApiGatewayHttpRequest
