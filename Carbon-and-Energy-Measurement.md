@@ -27,4 +27,9 @@ Average amount of carbon per request/call can be calculated by dividing by the n
 
 * USE1-ApiGatewayHttpRequest
 
-The other important metric would probably be the duration and memory usage of a lambda.
+The other important metric would probably be the duration and memory usage of a lambda. KPI of importance here appear at first glance to be.
+
+* DataTransfer-In-Bytes
+* DataTransfer-Out-Bytes
+* C3DataTransfer-In-Bytes
+* C3DataTransfer-Out-Bytes
