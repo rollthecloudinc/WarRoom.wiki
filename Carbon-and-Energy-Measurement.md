@@ -15,7 +15,7 @@ At the most general level api gateway is conduit to measure carbon based on giga
 
 * USE1-DataTransfer-Out-Bytes
 
-The bytes transferred out can be converted to gigabytes than multiplied by known conversion scales for energy and carbon. The turth probably lies somewhere between the conservative and unconservative conversion factors.
+The bytes transferred out can be converted to gigabytes than multiplied by known conversion scales for energy and carbon. The truth probably lies somewhere between the conservative and unconservative conversion factors.
 
 * https://ismaelvelasco.dev/emissions-in-1gb
 
@@ -26,3 +26,5 @@ We can also use the size of the incoming http request for the same purpose.
 Average amount of carbon per request/call can be calculated by dividing by the number of requests/calls per day/hour/month/year etc.
 
 * USE1-ApiGatewayHttpRequest
+
+The other important metric would probably be the duration and memory usage of a lambda.
