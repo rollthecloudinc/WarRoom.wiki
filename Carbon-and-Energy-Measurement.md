@@ -39,3 +39,7 @@ C3 = The amount of data transferred into Amazon Lambda from Amazon EC2 within th
 I think this is what c3 means from I was able to inturpret from the s3 billing and usage description.
 
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/aws-usage-report-understand.html
+
+Explains usage reports KPI for data transfer
+
+https://docs.aws.amazon.com/cur/latest/userguide/cur-data-transfers-charges.html
