@@ -18,3 +18,7 @@ At the most general level api gateway is conduit to measure carbon based on giga
 The bytes transferred out can be converted to gigabytes than multiplied by known conversion scales for energy and carbon. The turth probably lies somewhere between the conservative and unconservative conversion factors.
 
 * https://ismaelvelasco.dev/emissions-in-1gb
+
+We can also use the size of the incoming http request for the same purpose.
+
+* USE1-ApiGatewayHttpSize
