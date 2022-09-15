@@ -10,3 +10,11 @@ Reports that are missing but might be able to grab info from else where.
 * Keyspaces
 
 Energy and carbon costs of transferring data between internal aws systems like consuming key spaces tables from lambda.
+
+At the most general level api gateway is conduit to measure carbon based on gigabits transfered out.
+
+* USE1-DataTransfer-Out-Bytes
+
+The bytes transferred out can be converted to gigabytes than multiplied by known conversion scales for energy and carbon.
+
+* https://ismaelvelasco.dev/emissions-in-1gb
