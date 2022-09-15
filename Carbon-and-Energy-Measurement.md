@@ -43,3 +43,7 @@ https://docs.aws.amazon.com/AmazonS3/latest/userguide/aws-usage-report-understan
 Explains usage reports KPI for data transfer
 
 https://docs.aws.amazon.com/cur/latest/userguide/cur-data-transfers-charges.html
+
+* Lambda-GB-Second
+
+Published Mar 23 2020. AWS Lambda measures your usage time with a metric called GB-second. Every month you are given 1M free requests, and 400.000 GB-seconds. GB-seconds are the number of seconds your function runs for, multiplied by the amount of RAM memory consumed.
