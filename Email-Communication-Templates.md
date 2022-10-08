@@ -1,3 +1,29 @@
+Here are some guidelines and templates you can use (make sure to add your own style).
+
+DO's:
+✔️ Send a message
+✔️ Introduce yourself
+✔️ Mention how you found them
+✔️ Connect on common ground (shared interests, groups, mutual connections, employers...)
+✔️ Tell the specific reason you’re reaching out
+✔️ Be direct & add value
+
+DONT'S
+✖️ Use canned invitations
+✖️ Ask for a job or anything that would make the person uncomfortable
+✖️ Spam with irrelevant messages
+✖️ Make grammar mistakes
+✖️ Cold message without a good reason
+✖️ Expect everyone to accept your request
+
+As your craft your message, your request should have these five P’s:
+➖ Polite
+➖ Pertinent
+➖ Personalized
+➖ Professional
+➖ Praiseful
+
+
 Hi [first name],
 It was great meeting you yesterday at [event]. I’d love to connect and learn more about [company name] and stay up to date with what your company is doing.
 
