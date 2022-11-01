@@ -1,0 +1,1 @@
+Consider spinning up our own runners in the least carbon intense region to execute Github workflows. Azure would be the least expensive.
