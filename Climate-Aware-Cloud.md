@@ -20,6 +20,9 @@
   * proxy
     * What is the climate aware proxy?
       * How does the climate aware proxy save carbon?
+  * app
+    * What is a climate aware app?
+      * What makes the climate aware app different from other web apps?
 
 # Console
 
