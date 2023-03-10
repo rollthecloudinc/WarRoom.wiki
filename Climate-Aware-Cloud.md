@@ -40,6 +40,12 @@ Services:
 
 ## Database
 
+Neutralize resources and infrastructure and low carbon for compute when saving data.
+
 ## Proxy
 
+Maximize carbon savings by bouncing http requests to data centers using clean energy.
+
 ## App
+
+Create low code climate aware web sites and apps.
