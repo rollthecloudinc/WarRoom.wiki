@@ -34,4 +34,4 @@ Services:
 * Proxy
   * Register your own custom end-points.
 * App
-  * Create and manage climate aware apps.
+  * Create and manage climate aware web apps.
