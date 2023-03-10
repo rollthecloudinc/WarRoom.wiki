@@ -49,3 +49,5 @@ Maximize carbon savings by bouncing http requests to data centers using clean en
 ## App
 
 Create low code climate aware web sites and apps.
+
+# Subscriptions / Pricing
