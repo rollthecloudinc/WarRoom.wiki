@@ -45,6 +45,7 @@ Neutralize resources, infrastructure using low carbon tech for compute when savi
 Storages:
 * Github repos
 * Leafcloud
+* Green Cloud
 * Filecoin Green / Sustainable Blockchain
 
 ## Proxy
