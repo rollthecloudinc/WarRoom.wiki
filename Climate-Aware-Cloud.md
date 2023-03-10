@@ -27,3 +27,11 @@
 # Console
 
 ## Dashboard
+
+Services:
+* Database
+  * Create and manage climate aware databases
+* Proxy
+  * Register your own custom end-points.
+* App
+  * Create and manage climate aware apps.
