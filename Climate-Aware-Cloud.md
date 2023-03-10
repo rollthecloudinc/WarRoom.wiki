@@ -40,7 +40,7 @@ Services:
 
 ## Database
 
-Neutralize resources and infrastructure and low carbon for compute when saving data.
+Neutralize resources, infrastructure using low carbon tech for compute when saving data.
 
 ## Proxy
 
