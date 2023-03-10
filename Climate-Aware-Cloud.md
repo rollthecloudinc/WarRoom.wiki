@@ -6,3 +6,11 @@
   * hosted hedge proxy
 * store: data.climateaware.store
   * hosted hedge store indirectly fronted by proxy
+
+# Main
+
+## Home Page
+
+# Console
+
+## Dashboard
