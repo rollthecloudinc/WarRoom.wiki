@@ -42,6 +42,11 @@ Services:
 
 Neutralize resources, infrastructure using low carbon tech for compute when saving data.
 
+Storages:
+* Github repos
+* Leafcloud
+* Filecoin Green / Sustainable Blockchain
+
 ## Proxy
 
 Maximize carbon savings by bouncing http requests to data centers using clean energy.
