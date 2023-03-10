@@ -52,6 +52,7 @@ Storages:
 Maximize carbon savings by bouncing http requests to data centers using clean energy.
 
 * Assistive tech services for making your services compatible with proxy minimal carbon.
+* Publish service as part of carbon aware api catalog (optional) - for public apis.
 
 ## App
 
