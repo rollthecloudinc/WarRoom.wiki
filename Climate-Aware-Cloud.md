@@ -11,6 +11,9 @@
 
 ## Home Page
 
+* What is climate aware cloud?
+* What services are part of climate aware cloud
+
 # Console
 
 ## Dashboard
