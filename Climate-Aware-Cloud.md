@@ -4,7 +4,7 @@
   * The administrative console
 * proxy: proxy.climateaware.cloud
   * hosted hedge proxy
-* store: data.climateaware.store
+* store: db.climateaware.cloud
   * hosted hedge store indirectly fronted by proxy
 
 # Main
@@ -12,7 +12,14 @@
 ## Home Page
 
 * What is climate aware cloud?
+  * What makes climate aware cloud different from other clouds?
 * What services are part of climate aware cloud
+  * database
+    * What is the climate aware database?
+      * How does the climate aware database differ from other databases?
+  * proxy
+    * What is the climate aware proxy?
+      * How does the climate aware proxy save carbon?
 
 # Console
 
