@@ -46,6 +46,8 @@ Neutralize resources, infrastructure using low carbon tech for compute when savi
 
 Maximize carbon savings by bouncing http requests to data centers using clean energy.
 
+* Assistive tech services for making your services compatible with proxy minimal carbon.
+
 ## App
 
 Create low code climate aware web sites and apps.
