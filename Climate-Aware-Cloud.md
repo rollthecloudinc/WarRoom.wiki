@@ -55,6 +55,10 @@ Maximize carbon savings by bouncing http requests to data centers using clean en
 * Assistive tech services for making your services compatible with proxy minimal carbon.
 * Publish service as part of carbon aware api catalog (optional) - for public apis.
 
+## Blockchain
+
+Schedule fvm workloads on providers in low carbon intensity energy grids.
+
 ## App
 
 Create low code climate aware web sites and apps.
