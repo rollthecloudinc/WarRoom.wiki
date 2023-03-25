@@ -5,3 +5,5 @@ ZeroRest is a WasmCloud capability provider for communicating with any AWS servi
 climate aware static file server
 
 Climate aware static file server is a WasmCloud actor that serves static files directly embedded into the wasi program. The actor also uses Zerorest to record SCI (software carbon intensity) using AWS Opensearch. Complete self-contained package for deploying any static website on wasmcloud with thorough carbon emissions tracking.
+
+The climate aware static file server will replace Github and Azure Static Site hosting. 
