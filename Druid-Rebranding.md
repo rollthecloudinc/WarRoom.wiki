@@ -1,7 +1,7 @@
 Consider rebranding all primary parts of climate aware tools back to druid.
 
-* hedge = druid-db | ddb
-* quell = druid-ng | dng
+* hedge = druid-db | ddb | druid-store
+* quell = druid-ng | dng | druid-libs
 * spearhead = druid
   * ddb
   * dng
