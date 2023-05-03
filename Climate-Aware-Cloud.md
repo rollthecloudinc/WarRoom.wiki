@@ -67,3 +67,20 @@ Distributions:
 * Documentation Site
 
 # Pricing
+
+# UI Concepts
+
+## Console
+
+Primary left slim nav
+* databases
+  * db 1
+    * entity 1
+    * entity 2
+* proxies
+  * proxy 1
+  * proxy 2
+* sites
+  * site 1
+  * site 2
+  * site 3
