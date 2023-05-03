@@ -6,4 +6,4 @@ Consider rebranding all primary parts of climate aware tools back to druid.
   * ddb
   * dng
 
-We can also leave hedge and quell along but rename spearhead as druid.
+We can also leave hedge and quell alone but rename spearhead as druid.
