@@ -76,7 +76,17 @@ Primary left slim nav
 * databases
   * db 1
     * entity 1
+     * contract
+       * schema
+       * rules
+       * custom validators
+       * hooks
     * entity 2
+     * contract
+       * schema
+       * rules
+       * custom validators
+       * hooks
 * proxies
   * proxy 1
   * proxy 2
