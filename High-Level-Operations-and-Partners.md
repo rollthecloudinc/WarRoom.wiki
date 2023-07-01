@@ -62,12 +62,12 @@
 
 ## Scripting & Programming Languages
 
-## Typescript
+### Typescript
 
-## JavaScript
+### JavaScript
 
-## Node.JS
+### Node.JS
 
-## GoLang
+### GoLang
 
-## Bash
+### Bash
