@@ -1,4 +1,4 @@
-UPDATE: The enterprise should migrate ALL prod domains to .eco domains. Even consider making .eco a standard for ALL websites including the dev sites.
+UPDATE: The enterprise should migrate ALL prod domains to .eco domains. Even consider making .eco a standard for ALL websites including the dev sites. Moving forward any NEW sites MUST be hosted on .eco domains.
 
 ## Authentication
 
