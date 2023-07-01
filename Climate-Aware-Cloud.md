@@ -94,5 +94,11 @@ Primary left slim nav
   * proxy 2
 * sites
   * site 1
+    * pages
+      * /
+      * /home
+      * /about
+      * /products
+        * /[category]
   * site 2
   * site 3
