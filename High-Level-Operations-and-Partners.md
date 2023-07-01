@@ -89,9 +89,25 @@
 * website:
 * cost:
 
-## Donations
+## Donations & Ecomm
+
+### Zeffy
+
+* website:
+* cost:
+
+## Bonfire
+
+* website:
+* cost:
 
 ## Domains
+
+### AWS
+
+### GoDaddy
+
+### Porkbun
 
 ## Communities
 
