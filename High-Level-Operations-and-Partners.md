@@ -138,3 +138,15 @@
 
 * website:
 * cost:
+
+## Carbon Intensity Reporting
+
+### WattTime
+
+* website:
+* cost:
+
+### Electricity Maps
+
+* website:
+* cost:
