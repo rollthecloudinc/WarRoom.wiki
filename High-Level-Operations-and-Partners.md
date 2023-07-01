@@ -40,3 +40,22 @@
 
 * website:
 * cost:
+
+## Video and Media
+
+### YouTube
+
+* website:
+* cost:
+
+### Canva
+
+* website:
+* cost:
+
+## AI
+
+### Runway
+
+* website:
+* cost:
