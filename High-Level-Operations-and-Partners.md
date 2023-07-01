@@ -59,3 +59,15 @@
 
 * website:
 * cost:
+
+## Scripting & Programming Languages
+
+## Typescript
+
+## JavaScript
+
+## Node.JS
+
+## GoLang
+
+## Bash
