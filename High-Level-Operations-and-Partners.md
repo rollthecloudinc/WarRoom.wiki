@@ -72,4 +72,23 @@
 
 ### Bash
 
+## Cloud
+
+### AWS
+
+* website:
+* cost:
+
+### Azure
+
+* website:
+* cost:
+
+### Cloudflare
+
+* website:
+* cost:
+
 ## Donations
+
+## Domains
