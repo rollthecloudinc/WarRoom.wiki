@@ -76,12 +76,14 @@ Primary left slim nav
 * databases
   * db 1
     * entity 1
+      * data
       * contract
         * schema
         * rules
         * custom validators
         * hooks
     * entity 2
+      * data
       * contract
         * schema
         * rules
