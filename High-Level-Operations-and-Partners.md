@@ -155,3 +155,15 @@
 
 * website:
 * cost:
+
+## User Management
+
+### AWS Cognito
+
+* website:
+* cost:
+
+### Google
+
+* website:
+* cost:
