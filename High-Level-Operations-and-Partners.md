@@ -167,3 +167,27 @@
 
 * website:
 * cost:
+
+## Banking
+
+### Mercury
+
+* website:
+* cost:
+
+### BlueVine
+
+* website:
+* cost:
+
+## Payment Processing
+
+### Paypal
+
+* website:
+* cost:
+
+### Strip
+
+* website:
+* cost:
