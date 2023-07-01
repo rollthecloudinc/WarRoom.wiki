@@ -1,3 +1,5 @@
+UPDATE: The enterprise should migrate ALL prod domains to .eco domains. Even consider making .eco a standard for ALL websites including the dev sites.
+
 ## Authentication
 
 * dev: https://sso.druidcloud.dev
