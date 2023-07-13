@@ -7,6 +7,11 @@
   * sparkle
   * glimmer
 * claw
+  * grip
+  * move
+  * transport
+  * crush
+  * pick-up
 * lux
 * mirror
   * aware
