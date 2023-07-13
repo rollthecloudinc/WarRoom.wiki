@@ -1,3 +1,6 @@
+<img width="187" alt="Screen Shot 2023-07-13 at 2 24 58 AM" src="https://github.com/rollthecloudinc/WarRoom/assets/73197190/01f8fef7-d887-4218-b315-cdac46112c1c">
+
+
 * main domain: climateaware.cloud
   * primary top domain / landing page / marketing / subscription/ sign-up
 * console domain console.climateaware.cloud
