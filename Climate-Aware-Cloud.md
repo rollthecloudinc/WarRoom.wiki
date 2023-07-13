@@ -6,6 +6,7 @@
   * shiny
   * sparkle
   * glimmer
+  * small
 * claw
   * grip
   * move
