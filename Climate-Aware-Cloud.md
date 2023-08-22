@@ -20,13 +20,13 @@
 
 # Summary
 
-* main domain: climateaware.cloud
+* main domain: climateaware.eco
   * primary top domain / landing page / marketing / subscription/ sign-up
 * console domain console.climateaware.cloud
   * The administrative console
-* proxy: proxy.climateaware.cloud
+* proxy: proxy.climateaware.eco
   * hosted hedge proxy
-* store: db.climateaware.cloud
+* store: db.climateaware.eco
   * hosted hedge store indirectly fronted by proxy
 
 # Main
