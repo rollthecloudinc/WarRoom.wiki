@@ -22,7 +22,7 @@
 
 * main domain: climateaware.eco
   * primary top domain / landing page / marketing / subscription/ sign-up
-* console domain console.climateaware.cloud
+* console domain console.climateaware.eco
   * The administrative console
 * proxy: proxy.climateaware.eco
   * hosted hedge proxy
