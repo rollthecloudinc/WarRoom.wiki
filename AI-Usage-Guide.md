@@ -4,3 +4,4 @@
 * Create JSON structures for use cases like classifieds sites, forum, etc.
 * Convert generated json structures to opensearch index mappings, relational database models, etc.
 * generate forms, data tables, etc.
+* Convert user entered filters like via json rules engine to opensearch queries / search templates
