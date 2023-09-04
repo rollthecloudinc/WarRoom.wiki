@@ -3,3 +3,4 @@
 * Crawl web pages
 * Create JSON structures for use cases like classifieds sites, forum, etc.
 * Convert generated json structures to opensearch index mappings, relational database models, etc.
+* generate forms, data tables, etc.
