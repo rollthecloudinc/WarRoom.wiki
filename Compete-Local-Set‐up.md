@@ -6,7 +6,7 @@
 * NVM (node version manager)
   * mac: requires XCode install
 
-#Github
+# Github
 
 Creating an SSH key for GitHub involves generating a new SSH key, adding it to the ssh-agent, and adding it to your GitHub account. Here's how you can do it:
 
