@@ -5,6 +5,9 @@
   * requires intervention by admin to create new IAM user and manage permissions.
 * NVM (node version manager)
   * mac: requires XCode install
+  * install node 18 (latest)
+    * nvm install 18
+    * make 18 default: nvm alist default 18
 
 # Github
 
