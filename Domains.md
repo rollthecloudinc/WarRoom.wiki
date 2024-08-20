@@ -25,10 +25,12 @@ Update : (2024-08-20) : We should investigate using Azure or Google instead. One
 
 Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serverless api that contains all the functions to run druids and automate creation. Also provides powerful datastore integrated github as a modern, green database replacement. Vertigo is hosted on aws using lambdas and api gateway.
 
-## Vertigo App
+## Github App
 
 * dev: https://vertigoapp.druidcloud.dev
+  * https://climatewarrior-dev.rollthecloud.com
 * prod: https://vertigo.druidcloud.app
+  * https://climatewarrior.rollthecloud.com
 * dev install: https://github.com/apps/rtc-vertigo-dev
 * prod install: https://github.com/apps/rtc-vertigo
 * repo: https://github.com/rollthecloudinc/vertigoapp
@@ -43,7 +45,7 @@ Low carbon data storage for JSON, documents, and media files.
 * dev: https://search.druidcloud.dev
 * prod: https://search.druidcloud.io
 
-## Druid Demo
+## Spearhead Demo
 
 * dev: https://demo.druidcloud.dev
 * prod: https://demo.druidcloud.io
