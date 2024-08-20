@@ -36,3 +36,5 @@ Any data being stored will be brokered regardless of end storage through hedge. 
 No exceptions all websites will be deployed on Azure Static Web App. The charity always favors building websites to be hosted statically. In cases where this is not possible when working with a client for example it is up to the enterprise architect. However, there are always only two choices: AWS or Azure. The charity ONLY hosts infrastructure on either AWS or Cloud. So if you would like to use something like Cloudflare, Heroku out of luck. No exception.
 
 ## Api Hosting
+
+We favor serverless architecture on aws. However, using azure can be acceptable. AWS is our goto for hosting APIs using AWS Api Gateway and Lambda.
