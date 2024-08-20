@@ -13,6 +13,8 @@ The single sign on web experience is managed by AWS Cognito.
 
 ClassifiedsDev is intended to function as a single user pool for all internal and external registrations related to the web products.
 
+Update : (2024-08-20) : We should investigate using Azure or Google instead. One system for all users regardless of employee, contractor, customer, customers user, etc.
+
 ## Vertigo API
 
 * dev: https://vertigo.druidcloud.dev
