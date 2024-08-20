@@ -15,11 +15,13 @@ ClassifiedsDev is intended to function as a single user pool for all internal an
 
 Update : (2024-08-20) : We should investigate using Azure or Google instead. One system for all users regardless of employee, contractor, customer, customers user, etc. Azure is just so much more powerful for user management also can take advantage of grant. It makes a lot of sense to use Aure for all user management.
 
-## Vertigo API
+## HEDGE
 
 * dev: https://vertigo.druidcloud.dev
+  * https://hedge-dev.rollthecloud.com
 * prod: https://vertigo.druidcloud.io
-* repo: https://github.com/rollthecloudinc/verti-go
+  * https://hedge.rollthecloud.com
+* repo: https://github.com/rollthecloudinc/hedge
 
 Vertigo is a back-end work horse, data store of druidcloud. This a monorepo serverless api that contains all the functions to run druids and automate creation. Also provides powerful datastore integrated github as a modern, green database replacement. Vertigo is hosted on aws using lambdas and api gateway.
 
