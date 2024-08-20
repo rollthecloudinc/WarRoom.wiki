@@ -93,3 +93,5 @@ The nonprofit main site.
 
 * climateaware.rollthecloud.com
 * lovely.rollthecloud.com (canva app)
+* silo.rollthecloud.com
+* vial.rollthecloud.com
