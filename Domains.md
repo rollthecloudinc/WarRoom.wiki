@@ -97,3 +97,4 @@ The nonprofit main site.
 * vial.rollthecloud.com
 * communitygarden.rollthecloud.com
 * craddle.rollthecloud.com
+* proximity.rollthecloud.com
