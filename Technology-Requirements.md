@@ -49,4 +49,7 @@ Initiative specific Ai will be implemented using Azure Open Ai. Requests for ini
 
 ## Websites and Apps
 
+* https://github.com/rollthecloudinc/spearhead
+* https://github.com/rollthecloudinc/simple
+
 All websites are to be created using Spearherad. The only exceptions will be smaller projects. Smaller projects may use simple instead. Simple may also be used in edge cases where talent, resources are not proficient with Angular. However, it is highly discouraged to use simple for anything requiring data collection, advanced user interaction. The primary use case for simple is landing pages and/or sites with a single or afew static pages. Canva is also another option to put up a website or concept quickly especially for non devs.
