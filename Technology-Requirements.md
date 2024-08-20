@@ -46,3 +46,7 @@ We favor serverless architecture on aws. However, using azure can be acceptable.
 All employees will have access to scent the charities official generic Ai using Azure OpenAI. Contractors, Volunteers may request access to scent. Access to scent will only be granted for duration of contractor contract or volunteering duration. Intellectual property of the charity such as; code, documents, etc. may be freely used in ai via copy paste, training, etc. Intellectual property of the charity can only be used, copy pasted into scent. Do not copy and paste, share code, document text, files, etc. on other Ai platforms like a personal gmail account with Gemani.
 
 Initiative specific Ai will be implemented using Azure Open Ai. Requests for initiative specific Ais require request, review, and sign-off from enterprise architect.
+
+## Websites and Apps
+
+All websites are to be created using Spearherad. The only exceptions will be smaller projects. Smaller projects may use simple instead. Simple may also be used in edge cases where talent, resources are not proficient with Angular. However, it is highly discouraged to use simple for anything requiring data collection, advanced user interaction. The primary use case for simple is landing pages and/or sites with a single or afew static pages.
