@@ -41,6 +41,8 @@ We favor serverless architecture on aws. However, using azure can be acceptable.
 
 ## Ai
 
+* scent.rollthecloud.com
+
 All employees will have access to scent the charities official generic Ai using Azure OpenAI. Contractors, Volunteers may request access to scent. Access to scent will only be granted for duration of contractor contract or volunteering duration. Intellectual property of the charity such as; code, documents, etc. may be freely used in ai via copy paste, training, etc. Intellectual property of the charity can only be used, copy pasted into scent. Do not copy and paste, share code, document text, files, etc. on other Ai platforms like a personal gmail account with Gemani.
 
-* scent.rollthecloud.com
+Initiative specific Ai will be implemented using Azure Open Ai. Requests for initiative specific Ais require request and sign-off from enterprise architect.
