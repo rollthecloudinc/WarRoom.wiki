@@ -1,6 +1,6 @@
 ## Computers
 
-All RTC work machines must be pop-os compatible.
+All RTC work machines must be pop-os compatible. Everyone regardless of department will be on pop-os. See software section of this doc for supporting non-compatible software for different departments such as; creative, HR, etc.
 
 pop-os compatible
 
