@@ -21,4 +21,4 @@ Exceptions:
 
 ## Web
 
-The official RTC domain is rollthecloud.com. Subdomains will be used for other websites, etc. for the charity. No more registering new domains for different initiatives. Doing so is difficult to manage also goes against our policy of neutralizing costs wherever possible. Differentiating between different environments separate from prod is implemented as a prefix such as; -dev, -qa, -test, -{employee/contractor}, etc.
+The official RTC domain is rollthecloud.com. Subdomains will be used for other websites, etc. for the charity. No more registering new domains for different initiatives. Doing so is difficult to manage also goes against our policy of neutralizing costs wherever possible. Differentiating between different environments separate from prod is implemented as a prefix such as; -dev, -qa, -test, -{employee/contractor/vendor/demo}, etc. Non-generic, dedicated environments for employees, contractors, vendors, demos for projects may include another generic environment prefix such as; -dev, -qa, -test.
