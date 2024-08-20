@@ -5,7 +5,7 @@ UPDATE: (08-20-2024) : All of these domains are to be migrated to base RTC domai
 ## Authentication
 
 * dev: https://sso.druidcloud.dev
-  * dev: https://sso-dev.rollthecloud.com
+  * dev: https://auth-dev.rollthecloud.com
 * prod: https://sso.druidcloud.io
   * prod: https://sso.rollthecloud.com
 
