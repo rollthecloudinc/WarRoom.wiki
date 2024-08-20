@@ -88,3 +88,8 @@ The nonprofit main site.
 
 * zing.eco
   * zing.rollthecloud.com
+
+# Others
+
+* climateaware.rollthecloud.com
+* lovely.rollthecloud.com (canva app)
