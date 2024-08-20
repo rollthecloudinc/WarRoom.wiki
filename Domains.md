@@ -13,7 +13,7 @@ The single sign on web experience is managed by AWS Cognito.
 
 ClassifiedsDev is intended to function as a single user pool for all internal and external registrations related to the web products.
 
-Update : (2024-08-20) : We should investigate using Azure or Google instead. One system for all users regardless of employee, contractor, customer, customers user, etc. Azure is just so much more powerful for user management also can take advantage of grant.
+Update : (2024-08-20) : We should investigate using Azure or Google instead. One system for all users regardless of employee, contractor, customer, customers user, etc. Azure is just so much more powerful for user management also can take advantage of grant. It makes a lot of sense to use Aure for all user management.
 
 ## Vertigo API
 
