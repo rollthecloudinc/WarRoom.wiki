@@ -75,11 +75,14 @@ The nonprofit main site.
 ## Gambit
 
 * gambit.eco
+  * gambit.rollthecloud.com
 
 ## Astral
 
 * astral.eco
+  * astral.rollthecloud.com
 
 ## Zing
 
 * zing.eco
+  * zing.rollthecloud.com
