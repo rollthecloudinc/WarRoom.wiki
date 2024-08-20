@@ -37,4 +37,4 @@ No exceptions all websites will be deployed on Azure Static Web App. The charity
 
 ## Api Hosting
 
-We favor serverless architecture on aws. However, using azure can be acceptable. AWS is our goto for hosting APIs using AWS Api Gateway and Lambda.
+We favor serverless architecture on aws. However, using azure can be acceptable. AWS is our goto for hosting APIs using AWS Api Gateway and Lambda. High volume apis may be migrated Azure to take advantage of the grant. However, given our philosophy of building for maximum portability may not really be necessary given the rolling architecture.
