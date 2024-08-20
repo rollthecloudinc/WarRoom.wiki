@@ -63,7 +63,7 @@ Online demonstration of spearhead. This should match up with demo in most cases.
 
 ## RollTheCloud
 
-* dev: https://dev.rollthecloud.com
+* dev: https://dev.rollthecloud.com (exception to prefix requirement for base domain)
 * prod: https://rollthecloud.com
 * repo: https://github.com/rollthecloudinc/rtc
 * build repo: https://github.com/rollthecloudinc/rtc-build
