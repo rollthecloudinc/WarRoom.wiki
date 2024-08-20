@@ -22,3 +22,15 @@ Exceptions:
 ## Web
 
 The official RTC domain is rollthecloud.com. Subdomains will be used for other websites, etc. for the charity. No more registering new domains for different initiatives. Doing so is difficult to manage also goes against our policy of neutralizing costs wherever possible. Differentiating between different environments separate from prod is implemented as a prefix such as; -dev, -qa, -test, -{employee/contractor/vendor/demo}, etc. Non-generic, dedicated environments for employees, contractors, vendors, demos for projects may include another generic environment prefix such as; -dev, -qa, -test.
+
+# Data Storage
+
+The official data storage system for the charity is our hedge deployment.
+
+* hedge.rollthecloud.com
+
+Any data being stored will be brokered regardless of end storage through hedge. As required new storage adaptors will be created to facilitate differing storage requirements between initiatives, departments, etc. New adapters will favor implementation as a extension within a separate repo and/or independent Lambda from hedge source code, main repo. However, hedge doesn't yet support a closed extensible architecture like Quell/Spearhead does. Therefore, until hedge does it is acceptable to integrate adapters directly into the main source as separate branches with pull requests. Integrations may consider using separate repos with packages hosted on Github to facilitate transition to a completely closed yet highly extensible architecture for hedge.
+
+## Web Hosting
+
+## Api Hosting
