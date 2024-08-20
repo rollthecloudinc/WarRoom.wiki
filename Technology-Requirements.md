@@ -38,3 +38,7 @@ No exceptions all websites will be deployed on Azure Static Web App. The charity
 ## Api Hosting
 
 We favor serverless architecture on aws. However, using azure can be acceptable. AWS is our goto for hosting APIs using AWS Api Gateway and Lambda. High volume apis may be migrated Azure to take advantage of the grant. However, given our philosophy of building for maximum portability may not really be necessary given the rolling architecture.
+
+## Ai
+
+All employees will have access to scent the charities official generic using Azure OpenAI. Contractors, Volunteers may request access to scent. Access to scent will only be granted for duration of contractor contract or volunteering duration. Intellectual property of the charity such as; code, documents, etc. may be freely used in ai via copy paste, training, etc. Intellectual property of the charity can only be used, copy pasted into scent. Do not copy and paste, share code, document text, files, etc. on other Ai platforms like a personal gmail account with Gemani.
