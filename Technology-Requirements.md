@@ -1,0 +1,22 @@
+## Computers
+
+All RTC work machines must be pop-os compatible.
+
+pop-os compatible
+
+* 64 bit
+
+## Operating System
+
+ALL RTC machines will use pop-os linux distro.
+
+## Software
+
+Favor software directly compatible with pop-os without installing packages.
+
+Exceptions:
+
+* Building our own software may require additional package installation. For example, ffmpeg for video processing.
+* For software that may offer significant advantages over pop-os compatible alternatives containers can be used. Any containers created specifically for an non-compatible software product must be available as an opensource image or private image. Private images must always be hosted on the RTC Github account using independent repos. Custom RTC images must be organized under the source repo for the image.
+
+
