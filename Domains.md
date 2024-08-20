@@ -1,5 +1,7 @@
 UPDATE: The enterprise should migrate ALL prod domains to .eco domains. Even consider making .eco a standard for ALL websites including the dev sites. Moving forward any NEW sites MUST be hosted on .eco domains.
 
+UPDATE: (08-20-2024) : All of these domains are to be migrated to base RTC domain: rollthecloud.com.
+
 ## Authentication
 
 * dev: https://sso.druidcloud.dev
