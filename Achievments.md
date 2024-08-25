@@ -32,6 +32,8 @@ Established presentation of cards in binder.
   * full ranger
 * Fighting
 * Main Vilons
+* Secondary Vilians
+* Thertiary Vilions (monsters)
 
 ## Aunties
 
@@ -40,5 +42,3 @@ Research lower cost printing alternatives.
 * bonfire
   * individual
   * bulk
-* Secondary Vilians
-* Thertiary Vilions (monsters)
