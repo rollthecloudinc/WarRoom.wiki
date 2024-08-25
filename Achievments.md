@@ -10,3 +10,27 @@
 ### Renew
 
 ### Lovely
+
+### Rangers
+
+Established presentation of cards in binder.
+
+* Power Rangers
+* Individuals (across all 3 sets)
+  * red
+    * face
+    * face ranger
+    * full ranger
+    * dinosaur
+    * machine
+  * pink
+  * blue
+  * black
+  * yellow
+* Aggregation
+  * full
+  * full ranger
+* Fighting
+* Main Vilons
+* Secondary Vilians
+* Thertiary Vilions (monsters)
